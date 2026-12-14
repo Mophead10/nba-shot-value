@@ -1,0 +1,7 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+scipy
+matplotlib
+nba_api   # only for get_current_season.py, run on your own computer
